@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>구리·남양주 고교생 대입 자가진단 | 대치IDA입시학원 구리직영점</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>
+/* ===== 실제 운영 시 여기만 바꾸면 됩니다 ===== */
+const CONFIG = {
+  ACADEMY_NAME: '대치IDA입시학원 구리직영점',
+  PHONE: '031-000-0000',            // 실제 대표번호로 교체
+  NAVER_FORM_URL: '',               // 예: 'https://form.naver.com/response/xxxx' — 비어 있으면 버튼 숨김
+  KAKAO_CHANNEL_URL: '',            // 예: 'https://pf.kakao.com/_xxxx/chat' — 비어 있으면 버튼 숨김
+  // 고교별 메모: 값을 넣으면 해당 학교 선택 시 결과 화면에 표시됩니다.
+  SCHOOL_NOTES: {
+    '구리고': '', '인창고': '', '수택고': '', '구리여고': '', '토평고': '',
+    '갈매고': '', '다산고': '', '도농고': '', '가운고': ''
+  }
+};
+</script>
+<style>
+:root{--navy:#0F2540;--navy2:#1B3A5F;--gold:#C5A059;--gold-soft:#F3EAD7;--bg:#F8FAFC;--line:#E2E8F0;--text:#1E293B;--muted:#64748B}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:18px 20px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand b{font-size:17px}.brand span{color:var(--gold);font-size:13px}
+.demo-badge{display:inline-block;font-size:12px;padding:3px 10px;border:1px solid rgba(197,160,89,.6);color:var(--gold);border-radius:999px}
+.hero{padding:28px 0 8px}
+.hero h1{font-size:clamp(22px,4vw,30px);margin:0 0 6px;color:var(--navy)}
+.hero p{margin:0;color:var(--muted)}
+.partner{display:none;margin:18px 0 0;padding:12px 16px;background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:8px;font-weight:700;color:var(--navy)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0;box-shadow:0 2px 10px rgba(15,37,64,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;color:var(--navy)}
+select,input[type=number],input[type=text],input[type=tel]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+select:focus,input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0}
+.chips label{margin:0;padding:8px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:500;color:var(--text)}
+.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+label{outline:2px solid var(--gold)}
+.range-row{display:flex;gap:12px;align-items:center}
+.range-row input[type=range]{flex:1;accent-color:var(--navy)}
+.range-row input[type=number]{width:84px;text-align:center}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:6px;border:0;border-radius:12px;padding:14px 22px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-primary{background:var(--navy);color:#fff;width:100%}
+.btn-primary:hover{background:var(--navy2)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+#result{display:none;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+#result.show{opacity:1;transform:none}
+h2{font-size:18px;color:var(--navy);margin:0 0 14px;display:flex;align-items:center;gap:8px}
+h2::before{content:'';width:4px;height:18px;background:var(--gold);border-radius:2px}
+.bar{margin:10px 0}
+.bar-top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.bar-track{height:14px;background:#EEF2F7;border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;width:0;border-radius:999px;transition:width 1s ease}
+.strategy{margin-top:16px;padding:16px;border-radius:12px;background:var(--navy);color:#fff}
+.strategy small{color:var(--gold)}.strategy strong{display:block;font-size:22px;margin:2px 0}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.line{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.line em{font-style:normal;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px}
+.line p{margin:8px 0 0;font-weight:700;color:var(--navy)}
+.up em{background:#FDECEC;color:#B42318}.fit em{background:var(--gold-soft);color:#8A6A2B}.safe em{background:#E7F5EE;color:#1E7A4D}
+.notice{font-size:12px;color:var(--muted);margin-top:10px}
+ol.tips{margin:0;padding-left:20px}ol.tips li{margin:8px 0}
+.school-note{display:none;margin-top:12px;padding:10px 14px;border-radius:10px;background:#F1F5F9;font-size:14px}
+.cta{text-align:center;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
+.cta h3{margin:0 0 6px;font-size:20px}.cta p{margin:0 0 16px;color:#CBD5E1}
+.cta .phone{margin:14px 0 0;font-size:14px}.cta .phone a{color:var(--gold);font-weight:700}
+/* 모달 */
+.modal{position:fixed;inset:0;background:rgba(15,37,64,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:480px;width:100%;max-height:90vh;overflow:auto;padding:24px}
+.modal-box h3{margin:0 0 4px;color:var(--navy)}
+.modal-box .field{margin:12px 0}
+.modal-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.modal-actions .btn{flex:1}
+pre.summary{white-space:pre-wrap;background:#F1F5F9;border-radius:10px;padding:14px;font:inherit;font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 0 40px}
+@media(max-width:640px){.grid,.lines{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap brand">
+    <div><b>대치IDA입시학원 구리직영점</b> <span>| 입시전략연구소</span></div>
+    <span class="demo-badge">데모 버전 · 가상 데이터 기반</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>구리·남양주 고교생 대입 자가진단</h1>
+    <p>내신과 모의고사 등급만 넣으면 1분 안에 나에게 맞는 전형과 지금 할 일을 알려드립니다.</p>
+    <div class="partner" id="partnerBanner"></div>
+  </section>
+
+  <form class="card" id="form">
+    <div class="grid">
+      <div>
+        <label for="school">학교</label>
+        <select id="school" required>
+          <option>구리고</option><option>인창고</option><option>수택고</option><option>구리여고</option><option>토평고</option>
+          <option>갈매고</option><option>다산고</option><option>도농고</option><option>가운고</option><option>기타</option>
+        </select>
+      </div>
+      <div>
+        <label id="gradeLabel">학년</label>
+        <div class="chips" role="radiogroup" aria-labelledby="gradeLabel">
+          <input type="radio" name="grade" id="g1" value="고1" checked><label for="g1">고1</label>
+          <input type="radio" name="grade" id="g2" value="고2"><label for="g2">고2</label>
+          <input type="radio" name="grade" id="g3" value="고3/N수"><label for="g3">고3/N수</label>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px">
+      <label id="trackLabel">희망 계열</label>
+      <div class="chips" role="radiogroup" aria-labelledby="trackLabel">
+        <input type="radio" name="track" id="t1" value="인문·상경" checked><label for="t1">인문·상경</label>
+        <input type="radio" name="track" id="t2" value="자연·공학"><label for="t2">자연·공학</label>
+        <input type="radio" name="track" id="t3" value="의약학"><label for="t3">의약학</label>
+        <input type="radio" name="track" id="t4" value="예체능"><label for="t4">예체능</label>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:18px">
+      <div>
+        <label for="gpaNum">주요 교과 평균 내신 등급</label>
+        <div class="range-row">
+          <input type="range" id="gpaRange" min="1" max="9" step="0.1" value="3" aria-label="내신 등급 슬라이더">
+          <input type="number" id="gpaNum" min="1" max="9" step="0.1" value="3.0" required>
+        </div>
+        <div class="hint">국·영·수·사/과 평균 (1.0 ~ 9.0)</div>
+      </div>
+      <div>
+        <label for="mockNum">모의고사 국수영탐 평균 등급</label>
+        <div class="range-row">
+          <input type="range" id="mockRange" min="1" max="9" step="0.1" value="3" aria-label="모의고사 등급 슬라이더">
+          <input type="number" id="mockNum" min="1" max="9" step="0.1" value="3.0" required>
+        </div>
+        <div class="hint">최근 2회 평균 (1.0 ~ 9.0)</div>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" type="submit" style="margin-top:22px">무료 진단 결과 보기</button>
+  </form>
+
+  <section id="result" aria-live="polite">
+    <div class="card">
+      <h2>내신 vs 모의고사 유불리</h2>
+      <div class="bar"><div class="bar-top"><span>내신 경쟁력</span><b id="gpaTxt"></b></div><div class="bar-track"><div class="bar-fill" id="gpaBar" style="background:var(--navy)"></div></div></div>
+      <div class="bar"><div class="bar-top"><span>모의고사 경쟁력</span><b id="mockTxt"></b></div><div class="bar-track"><div class="bar-fill" id="mockBar" style="background:var(--gold)"></div></div></div>
+      <div class="strategy"><small>추천 주력 전형</small><strong id="stratName"></strong><span id="stratWhy"></span></div>
+      <div class="school-note" id="schoolNote"></div>
+    </div>
+
+    <div class="card">
+      <h2>지원 가능 대학 라인 예시</h2>
+      <div class="lines">
+        <div class="line up"><em>상향</em><p id="lineUp"></p></div>
+        <div class="line fit"><em>적정</em><p id="lineFit"></p></div>
+        <div class="line safe"><em>안정</em><p id="lineSafe"></p></div>
+      </div>
+      <p class="notice">※ 참고용 추정치입니다. 일반적인 등급대 기준으로 묶은 예시이며, 실제 합격 가능성은 학교·전형·연도별 입결에 따라 크게 달라집니다.</p>
+    </div>
+
+    <div class="card">
+      <h2 id="tipTitle">지금 당장 챙겨야 할 전략 3가지</h2>
+      <ol class="tips" id="tips"></ol>
+    </div>
+
+    <div class="card cta">
+      <h3>내 생기부로 정확하게 다시 보고 싶다면</h3>
+      <p>자가진단은 등급만 본 결과입니다. 세특·활동까지 함께 보면 전략이 달라질 수 있어요.</p>
+      <button class="btn btn-gold" type="button" id="openModal">대치IDA 구리점 1:1 정밀 입시 진단 &amp; 생기부 컨설팅 예약</button>
+      <p class="phone">전화 문의 <a id="phoneLink"></a></p>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div id="modalForm">
+      <h3 id="modalTitle">1:1 정밀 진단 상담 예약</h3>
+      <p class="hint">데모 버전: 입력한 내용은 어디에도 전송·저장되지 않습니다.</p>
+      <form id="bookForm">
+        <div class="field"><label for="bName">학생명</label><input type="text" id="bName" required maxlength="20"></div>
+        <div class="field"><label for="bSchool">학교 / 학년</label><input type="text" id="bSchool" required maxlength="30"></div>
+        <div class="field"><label for="bPhone">연락처</label><input type="tel" id="bPhone" required placeholder="010-0000-0000" pattern="0\d{1,2}-?\d{3,4}-?\d{4}"></div>
+        <div class="field"><label for="bPartner">유입 제휴처</label><input type="text" id="bPartner" maxlength="40" placeholder="없으면 비워 두세요"></div>
+        <div class="field">
+          <label id="bWayLabel">희망 상담 방식</label>
+          <div class="chips" role="radiogroup" aria-labelledby="bWayLabel">
+            <input type="radio" name="way" id="w1" value="방문 상담" checked><label for="w1">방문 상담</label>
+            <input type="radio" name="way" id="w2" value="전화 상담"><label for="w2">전화 상담</label>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close>닫기</button>
+          <button type="submit" class="btn btn-primary">예약 신청</button>
+        </div>
+      </form>
+    </div>
+    <div id="modalDone" hidden>
+      <h3>예약 신청 내용 (데모)</h3>
+      <p class="hint">실제 운영 시에는 이 내용이 네이버 폼 / 카카오톡 채널로 전달됩니다. 지금은 복사해서 전달할 수 있어요.</p>
+      <pre class="summary" id="summary"></pre>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-gold" id="copyBtn">내용 복사</button>
+        <a class="btn btn-primary" id="naverLink" target="_blank" rel="noopener" hidden>네이버 폼으로 신청</a>
+        <a class="btn btn-primary" id="kakaoLink" target="_blank" rel="noopener" hidden>카카오톡 상담</a>
+        <button type="button" class="btn btn-ghost" data-close>닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>© 대치IDA입시학원 구리직영점 입시전략연구소 · 본 화면은 시연용 데모이며 결과는 참고용입니다.</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+$('phoneLink').textContent = CONFIG.PHONE;
+$('phoneLink').href = 'tel:' + CONFIG.PHONE.replace(/[^0-9+]/g, '');
+
+// 제휴처 쿼리 파라미터 (?partner=OO스터디카페)
+const partner = (new URLSearchParams(location.search).get('partner') || '').trim().slice(0, 40);
+if (partner) {
+  $('partnerBanner').textContent = `[${partner}] 회원 전용 무료 진단`;
+  $('partnerBanner').style.display = 'block';
+  $('bPartner').value = partner;
+}
+
+// 슬라이더 ↔ 숫자 입력 연동
+function link(rangeId, numId) {
+  const r = $(rangeId), n = $(numId);
+  r.addEventListener('input', () => n.value = Number(r.value).toFixed(1));
+  n.addEventListener('input', () => { if (n.value !== '') r.value = clamp(n.value); });
+  n.addEventListener('change', () => { if (n.value !== '') n.value = clamp(n.value).toFixed(1); });
+}
+const clamp = v => Math.min(9, Math.max(1, Number(v) || 1));
+link('gpaRange', 'gpaNum'); link('mockRange', 'mockNum');
+
+// 등급 → 경쟁력 점수(0~100)
+const toScore = g => Math.round((9 - g) / 8 * 100);
+
+// 전형 추천: d > 0 이면 내신이 더 좋음
+function decide(gpa, mock) {
+  const d = mock - gpa;
+  if (d >= 0.7) return gpa <= 2.0
+    ? { name: '수시 교과형', why: '내신이 모의고사보다 확실히 강하고 등급이 높아, 교과 성적 중심 전형이 가장 유리합니다.' }
+    : { name: '수시 학종형', why: '내신이 모의고사보다 강합니다. 세특·활동을 더해 학생부종합전형으로 경쟁력을 키우세요.' };
+  if (d <= -0.7) return { name: '정시 집중형', why: '모의고사가 내신보다 확실히 강합니다. 수능 중심으로 시간을 쓰는 것이 효율적입니다.' };
+  return Math.min(gpa, mock) <= 3.0
+    ? { name: '수시 학종형', why: '내신과 모의고사가 비슷하게 좋습니다. 생기부 완성도로 차이를 만들 수 있습니다.' }
+    : { name: '논술 병행형', why: '내신·모의고사가 비슷한 중위권입니다. 수시 1~2장을 논술로 써서 역전 기회를 노려 보세요.' };
+}
+
+// 일반적 등급대 기준 그룹 (참고용)
+const TIERS = [
+  [1.3, '최상위권 대학·의약학'], [1.8, '인서울 최상위권'], [2.5, '인서울 상위권'],
+  [3.3, '인서울 중상위권'], [4.2, '수도권 주요 대학'], [5.0, '지방 거점국립대'],
+  [6.0, '수도권·지역 일반대'], [9.1, '전문대·특기 맞춤 전형']
+];
+const tierIdx = g => TIERS.findIndex(([max]) => g <= max);
+// 상향·적정·안정 3칸. 맨 위/맨 아래라 한 칸 위·아래 그룹이 없으면 같은 그룹 안에서 나눠 표시
+const lineup = i => [
+  i > 0 ? TIERS[i - 1][1] : TIERS[i][1] + ' 상위 학과',
+  TIERS[i][1],
+  i < TIERS.length - 1 ? TIERS[i + 1][1] : TIERS[i][1] + ' 안정 학과'
+];
+
+const TRACK_TIPS = {
+  '인문·상경': ['국어·사회 세특에 "왜?"로 시작하는 탐구 질문을 하나씩 남기세요 (예: 구리시 전통시장 소비 변화).', '경제·통계 기사 1편을 읽고 수학 수행평가와 연결해 보세요.'],
+  '자연·공학': ['수학·과학 수업 내용을 코드나 실험으로 직접 확인한 기록을 남기세요.', '정보 과목에서 지역 공공데이터(교통·환경)를 분석하는 탐구를 1건 만드세요.'],
+  '의약학': ['생명과학·화학 세특에 실험 설계와 결과 해석 과정을 구체적으로 남기세요.', '의료 윤리·보건 데이터 주제 독서를 1권 하고 토론·발표로 연결하세요.'],
+  '예체능': ['실기 준비 시간표를 먼저 고정하고, 남는 시간을 내신 주요 과목에 배분하세요.', '전공 관련 작품·기록을 포트폴리오로 꾸준히 정리하세요.']
+};
+const GRADE_TIPS = {
+  '고1': '고1은 진로 방향을 정하는 시기입니다. 과목 선택 전에 관심 분야 키워드 3개를 정해 두세요.',
+  '고2': '고2 세특이 학종의 핵심입니다. 한 학기에 깊은 탐구 1건을 끝까지 완성하는 것이 여러 개보다 낫습니다.',
+  '고3/N수': '지금은 새 활동보다 마무리가 중요합니다. 최저 기준 확보와 원서 조합(상향·적정·안정)에 집중하세요.'
+};
+
+$('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const gpa = clamp($('gpaNum').value), mock = clamp($('mockNum').value);
+  const grade = document.querySelector('[name=grade]:checked').value;
+  const track = document.querySelector('[name=track]:checked').value;
+  const school = $('school').value;
+  const s = decide(gpa, mock);
+
+  $('gpaTxt').textContent = `${gpa.toFixed(1)}등급 · ${toScore(gpa)}점`;
+  $('mockTxt').textContent = `${mock.toFixed(1)}등급 · ${toScore(mock)}점`;
+  $('stratName').textContent = s.name;
+  $('stratWhy').textContent = s.why;
+
+  // 대학 라인은 추천 전형에 맞는 성적으로 계산
+  const base = s.name === '정시 집중형' ? mock : s.name === '논술 병행형' ? Math.min(gpa, mock) : gpa;
+  const i = tierIdx(base);
+  [$('lineUp').textContent, $('lineFit').textContent, $('lineSafe').textContent] = lineup(i);
+
+  $('tipTitle').textContent = `${grade} · ${track} 지금 당장 챙겨야 할 전략 3가지`;
+  $('tips').replaceChildren(...[GRADE_TIPS[grade], ...TRACK_TIPS[track]].map(t => Object.assign(document.createElement('li'), { textContent: t })));
+
+  const note = CONFIG.SCHOOL_NOTES[school];
+  $('schoolNote').style.display = note ? 'block' : 'none';
+  $('schoolNote').textContent = note ? `📌 ${school} 메모: ${note}` : '';
+  $('bSchool').value = `${school} / ${grade}`;
+
+  const r = $('result');
+  r.style.display = 'block';
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    r.classList.add('show');
+    $('gpaBar').style.width = toScore(gpa) + '%';
+    $('mockBar').style.width = toScore(mock) + '%';
+  }));
+  r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+// 모달
+const modal = $('modal');
+function openModal() {
+  $('modalForm').hidden = false; $('modalDone').hidden = true;
+  modal.classList.add('open'); $('bName').focus();
+}
+const closeModal = () => { modal.classList.remove('open'); $('openModal').focus(); };
+$('openModal').addEventListener('click', openModal);
+modal.addEventListener('click', e => { if (e.target === modal || e.target.hasAttribute('data-close')) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+$('bookForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  if (!f.reportValidity()) return;
+  const text = [
+    `[${CONFIG.ACADEMY_NAME}] 1:1 정밀 진단 예약 신청`,
+    `학생명: ${$('bName').value.trim()}`,
+    `학교/학년: ${$('bSchool').value.trim()}`,
+    `연락처: ${$('bPhone').value.trim()}`,
+    `유입 제휴처: ${$('bPartner').value.trim() || '없음'}`,
+    `희망 상담: ${document.querySelector('[name=way]:checked').value}`,
+    `자가진단 결과: ${$('stratName').textContent} (내신 ${$('gpaNum').value} / 모의 ${$('mockNum').value})`
+  ].join('\n');
+  $('summary').textContent = text;
+  if (CONFIG.NAVER_FORM_URL) { $('naverLink').href = CONFIG.NAVER_FORM_URL; $('naverLink').hidden = false; }
+  if (CONFIG.KAKAO_CHANNEL_URL) { $('kakaoLink').href = CONFIG.KAKAO_CHANNEL_URL; $('kakaoLink').hidden = false; }
+  $('modalForm').hidden = true; $('modalDone').hidden = false;
+});
+
+$('copyBtn').addEventListener('click', async () => {
+  const text = $('summary').textContent;
+  try { await navigator.clipboard.writeText(text); }
+  catch { // file:// 등 클립보드 API가 막힌 환경용
+    const ta = Object.assign(document.createElement('textarea'), { value: text });
+    document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  $('copyBtn').textContent = '복사됨 ✓';
+  setTimeout(() => $('copyBtn').textContent = '내용 복사', 1500);
+});
+
+// 간단 자가 점검 (콘솔에 실패만 표시)
+console.assert(decide(1.5, 3.0).name === '수시 교과형', 'decide: 교과형');
+console.assert(decide(3.5, 4.5).name === '수시 학종형', 'decide: 학종형');
+console.assert(decide(4.0, 2.5).name === '정시 집중형', 'decide: 정시');
+console.assert(decide(4.0, 4.2).name === '논술 병행형', 'decide: 논술');
+console.assert(tierIdx(1.0) === 0 && tierIdx(9.0) === TIERS.length - 1, 'tierIdx 범위');
+console.assert(new Set(lineup(0)).size === 3 && new Set(lineup(TIERS.length - 1)).size === 3, 'lineup 중복 없음');
+</script>
+</body>
+</html>

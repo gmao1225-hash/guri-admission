@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 세특·진로 탐구 로드맵 리포트 (샘플) | 대치IDA입시학원 구리직영점</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--navy:#0F2540;--navy2:#1B3A5F;--gold:#C5A059;--gold-soft:#F3EAD7;--bg:#F8FAFC;--line:#E2E8F0;--text:#1E293B;--muted:#64748B}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;background:#E9EEF4;color:var(--text);line-height:1.55;font-size:14px;word-break:keep-all}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 20px;background:var(--navy);color:#fff}
+.toolbar a{color:#CBD5E1;text-decoration:none;font-size:13px}
+.demo-badge{font-size:12px;padding:3px 10px;border:1px solid rgba(197,160,89,.6);color:var(--gold);border-radius:999px}
+.print-btn{border:0;border-radius:10px;padding:10px 16px;background:var(--gold);color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+/* A4 한 장 = 210mm × 297mm */
+.page{width:210mm;min-height:297mm;margin:20px auto;padding:16mm 15mm;background:#fff;box-shadow:0 4px 24px rgba(15,37,64,.12);position:relative}
+.page-head{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:18px;font-size:12px;color:var(--muted)}
+.page-head b{color:var(--navy)}
+.page-foot{position:absolute;left:15mm;right:15mm;bottom:10mm;display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+h2{font-size:19px;color:var(--navy);margin:0 0 12px;display:flex;gap:8px;align-items:center}
+h2 .no{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--navy);color:var(--gold);font-size:14px}
+h3{font-size:15px;color:var(--navy);margin:0 0 6px}
+.lead{color:var(--muted);margin:-4px 0 14px}
+/* 표지 */
+.cover-top{background:var(--navy);color:#fff;border-radius:14px;padding:26px 24px;margin-bottom:18px}
+.cover-top small{color:var(--gold);letter-spacing:.08em}
+.cover-top h1{margin:6px 0 4px;font-size:26px}
+.cover-top p{margin:0;color:#CBD5E1}
+.info{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:18px}
+.info div{padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.info div:nth-child(4n){border-right:0}
+.info span{display:block;font-size:11px;color:var(--muted)}.info b{color:var(--navy)}
+.summary{display:grid;grid-template-columns:150px 1fr;gap:18px;border:1px solid var(--gold);background:linear-gradient(180deg,#fff,var(--gold-soft));border-radius:14px;padding:18px}
+.grade{display:grid;place-items:center;text-align:center;background:var(--navy);color:#fff;border-radius:12px}
+.grade b{font-size:48px;color:var(--gold);line-height:1}.grade span{font-size:12px;color:#CBD5E1}
+.meter{margin:8px 0}.meter-top{display:flex;justify-content:space-between;font-size:13px}
+.meter-track{height:10px;background:#E2E8F0;border-radius:999px;overflow:hidden}
+.meter-fill{height:100%;background:var(--navy);border-radius:999px}
+.one-line{margin-top:18px;padding:14px 16px;border-left:4px solid var(--gold);background:var(--bg);border-radius:8px}
+.toc{margin-top:18px;columns:2;padding-left:18px;color:var(--navy)}
+/* 키워드 매칭 */
+.kw{display:grid;grid-template-columns:80px 1fr 120px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line)}
+.kw b{color:var(--navy)}
+.chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;margin:2px 3px 2px 0}
+.chip.hit{background:var(--navy);color:#fff}.chip.miss{border:1px dashed #B42318;color:#B42318}
+.kw .pct{font-size:12px;text-align:right}
+.legend{font-size:12px;color:var(--muted);margin:8px 0 22px}
+/* 표 */
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top;text-align:left}
+th{background:var(--navy);color:#fff;font-weight:600}
+td:first-child{font-weight:700;color:var(--navy);white-space:nowrap;background:var(--bg)}
+td.act{background:var(--gold-soft)}
+/* 탐구 주제 */
+.topic{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px;break-inside:avoid}
+.topic-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.topic .region{flex-shrink:0;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--gold-soft);color:#8A6A2B}
+.topic .q{margin:4px 0 8px;color:var(--muted);font-style:italic}
+.topic-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:14px}
+.topic ol{margin:0;padding-left:18px}
+.topic dl{margin:0}.topic dt{font-size:11px;color:var(--muted)}.topic dd{margin:0 0 6px;font-weight:600;color:var(--navy)}
+/* 로드맵 */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.week{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px;padding:12px;break-inside:avoid}
+.week:nth-child(even){border-top-color:var(--gold)}
+.week small{color:var(--gold);font-weight:700}.week h3{margin:2px 0 8px}
+.week ul{margin:0 0 10px;padding-left:16px}
+.week .out{font-size:12px;background:var(--bg);border-radius:6px;padding:6px 8px}
+.closing{margin-top:22px;padding:16px;border-radius:12px;background:var(--navy);color:#fff}
+.closing b{color:var(--gold)}
+.disclaimer{font-size:11px;color:var(--muted);margin-top:12px}
+/* 화면이 좁을 때 (태블릿·모바일) */
+@media screen and (max-width:820px){
+  .page{width:auto;min-height:0;margin:12px;padding:20px 16px 48px}
+  .info{grid-template-columns:repeat(2,1fr)}.info div:nth-child(2n){border-right:0}
+  .summary,.topic-grid{grid-template-columns:1fr}.grade{padding:16px}
+  .road{grid-template-columns:1fr 1fr}.kw{grid-template-columns:64px 1fr}.kw .pct{grid-column:1/-1;text-align:left}
+  .toc{columns:1}table{font-size:12px}
+}
+@media screen and (max-width:480px){.road{grid-template-columns:1fr}}
+/* 인쇄 / PDF */
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar{display:none}
+  .page{margin:0;box-shadow:none;width:210mm;height:297mm;min-height:0;overflow:hidden;break-after:page}
+  .page:last-child{break-after:auto}
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <a href="index.html">← 데모 키트로 돌아가기</a>
+  <span class="demo-badge">데모 버전 · 가상 데이터 기반</span>
+  <button class="print-btn" onclick="window.print()">리포트 PDF 저장 / 인쇄하기</button>
+</div>
+<div id="report"></div>
+
+<!-- data/sample_student.json 을 못 읽을 때(파일 더블클릭으로 열 때) 쓰는 같은 내용의 예비 데이터 -->
+<script type="application/json" id="fallback">{"_notice": "100% 가상 데이터입니다. 실제 인물·학생과 관계없습니다.", "meta": {"reportDate": "2026-12-18", "reportId": "IDA-GURI-DEMO-0001", "lab": "대치IDA입시학원 구리직영점 입시전략연구소"}, "student": {"name": "김민준", "school": "구리고등학교", "grade": "2학년", "track": "자연·공학", "career": "컴퓨터공학 / AI 소프트웨어", "gpa": 2.3, "mock": 2.6}, "summary": {"overall": "B+", "oneLine": "정보·수학 세특은 진로와 잘 맞지만, 국어·영어 세특에서 '컴퓨터공학 관심'이 잘 드러나지 않습니다. 2학년 2학기에 지역 데이터를 쓴 탐구 1건을 완성하면 A등급까지 올라갈 수 있습니다.", "scores": [{"label": "진로 일관성", "value": 84}, {"label": "전공 적합성", "value": 78}, {"label": "탐구 깊이", "value": 66}, {"label": "공동체 역량", "value": 72}]}, "keywords": [{"subject": "수학", "match": 90, "hit": ["행렬", "알고리즘", "확률 모델"], "miss": ["최적화"]}, {"subject": "정보", "match": 95, "hit": ["파이썬", "자료구조", "데이터 분석"], "miss": []}, {"subject": "물리학", "match": 70, "hit": ["센서", "신호"], "miss": ["시뮬레이션"]}, {"subject": "영어", "match": 48, "hit": ["기술 기사 요약"], "miss": ["AI 윤리", "논문 읽기"]}, {"subject": "국어", "match": 40, "hit": ["토론"], "miss": ["기술 글쓰기", "AI와 언어"]}], "subjects": [{"subject": "국어", "strength": "토론 수업에서 근거를 들어 말하는 태도가 기록됨", "gap": "진로(컴퓨터공학)와 연결된 읽기·쓰기 활동이 없음", "action": "'AI가 만든 글, 누구의 글인가' 주제로 비평문 1편 작성"}, {"subject": "영어", "strength": "기술 기사를 요약해 발표한 기록이 있음", "gap": "한 번 발표로 끝나 깊이가 얕음", "action": "AI 윤리 관련 영어 기사 3편 비교 → 내 의견 에세이로 확장"}, {"subject": "수학", "strength": "행렬로 이미지 변환을 설명한 탐구가 구체적임", "gap": "결과를 코드로 확인한 과정이 빠져 있음", "action": "행렬 변환을 파이썬으로 직접 구현하고 결과 그림 첨부"}, {"subject": "정보·과학", "strength": "공공데이터를 파이썬으로 분석한 프로젝트가 돋보임", "gap": "분석 결과로 '무엇을 바꿀 수 있는지' 제안이 약함", "action": "지역 문제 1개를 골라 데이터 → 해결안까지 이어지는 탐구 수행"}], "topics": [{"title": "다산·갈매 신도시 출퇴근 교통 데이터로 버스 배차 최적화하기", "region": "다산신도시 · 갈매지구", "question": "신도시 인구는 늘었는데 출근 시간 버스는 왜 늘 꽉 찰까?", "method": ["경기도 버스 승하차 공공데이터를 시간대별로 내려받아 정리", "파이썬으로 혼잡 시간대·구간을 그래프로 표시", "간단한 최적화(그리디 방식)로 배차 간격을 다시 짜 보고 비교"], "subjects": ["정보", "수학(확률과 통계)", "사회문화"], "books": ["『알고리즘, 인생을 계산하다』", "『데이터는 어떻게 세상을 바꾸는가』"]}, {"title": "구리 농수산물도매시장 경매·유통 과정 자동화 아이디어", "region": "구리 농수산물도매시장", "question": "새벽 경매에서 손으로 하는 일 중 무엇을 기계가 대신할 수 있을까?", "method": ["공개된 품목별 경락 가격 데이터로 계절·요일별 가격 흐름 분석", "가격 예측을 위한 간단한 회귀 모델(엑셀 또는 파이썬) 만들기", "바코드·센서로 신선도를 기록하는 유통 자동화 흐름도 설계"], "subjects": ["정보", "수학", "통합과학"], "books": ["『세상을 바꾼 물류 이야기』", "『처음 배우는 머신러닝』"]}, {"title": "한강 구리 구간 수질·환경 데이터 시각화 대시보드 만들기", "region": "구리 한강시민공원 · 왕숙천 합류부", "question": "비가 많이 온 다음 날, 한강 수질은 얼마나 달라질까?", "method": ["물환경정보시스템 수질 측정값과 기상청 강수량 데이터를 날짜로 합치기", "강수량과 탁도·용존산소의 관계를 산점도로 확인", "웹 페이지(HTML·JS)로 누구나 볼 수 있는 대시보드 제작"], "subjects": ["정보", "지구과학", "화학"], "books": ["『데이터 시각화 교과서』", "『침묵의 봄』"]}], "roadmap": [{"week": "1주차", "goal": "주제 정하기", "tasks": ["탐구 주제 3선 중 1개 선택", "담당 선생님께 탐구 계획 짧게 공유", "데이터 출처 2곳 확보"], "output": "탐구 계획서 1쪽"}, {"week": "2주차", "goal": "데이터 모으고 정리", "tasks": ["공공데이터 내려받기·정리", "추천 도서 1권 읽고 핵심 3줄 메모", "영어 기사 1편 요약"], "output": "정리된 데이터 표 + 독서 메모"}, {"week": "3주차", "goal": "분석하고 결과 만들기", "tasks": ["파이썬으로 그래프 3개 이상 만들기", "결과에서 발견한 점 정리", "국어 비평문 초안 작성"], "output": "분석 결과 그래프 + 비평문 초안"}, {"week": "4주차", "goal": "발표하고 기록 남기기", "tasks": ["수행평가·수업 발표에 결과 활용", "한계점과 다음 탐구 질문 정리", "탐구 보고서 최종본 제출"], "output": "탐구 보고서 최종본 (세특 근거 자료)"}]}</script>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list = (arr, tag = 'li') => arr.map(x => `<${tag}>${esc(x)}</${tag}>`).join('');
+
+function render(d) {
+  const s = d.student, total = 4;
+  const head = `<div class="page-head"><span><b>대치IDA입시학원 구리직영점</b> | 입시전략연구소</span><span style="white-space:nowrap">${esc(s.name)} 학생 · ${esc(d.meta.reportDate)}</span></div>`;
+  const foot = n => `<div class="page-foot"><span>※ 100% 가상 학생 데이터로 만든 샘플 리포트입니다.</span><span>${n} / ${total}</span></div>`;
+
+  document.title = `${s.name} 학생 AI 세특·진로 탐구 로드맵 리포트 (샘플)`;
+  document.getElementById('report').innerHTML = `
+  <section class="page">
+    ${head}
+    <div class="cover-top">
+      <small>AI RECORD ANALYSIS REPORT</small>
+      <h1>생기부 기반 AI 세특·진로 탐구 로드맵</h1>
+      <p>${esc(d.meta.lab)} · 리포트 번호 ${esc(d.meta.reportId)}</p>
+    </div>
+    <div class="info">
+      <div><span>학생명</span><b>${esc(s.name)}</b></div>
+      <div><span>학교 / 학년</span><b>${esc(s.school)} ${esc(s.grade)}</b></div>
+      <div><span>계열</span><b>${esc(s.track)}</b></div>
+      <div><span>진단 일자</span><b>${esc(d.meta.reportDate)}</b></div>
+      <div style="grid-column:span 2"><span>희망 진로</span><b>${esc(s.career)}</b></div>
+      <div><span>내신 평균</span><b>${esc(s.gpa)}등급</b></div>
+      <div><span>모의고사 평균</span><b>${esc(s.mock)}등급</b></div>
+    </div>
+    <h2>종합 경쟁력 요약</h2>
+    <div class="summary">
+      <div class="grade"><div><span>종합 등급</span><br><b>${esc(d.summary.overall)}</b></div></div>
+      <div>${d.summary.scores.map(x => `
+        <div class="meter"><div class="meter-top"><span>${esc(x.label)}</span><b>${x.value}점</b></div>
+        <div class="meter-track"><div class="meter-fill" style="width:${Number(x.value)}%"></div></div></div>`).join('')}
+      </div>
+    </div>
+    <div class="one-line"><b>한 줄 진단</b><br>${esc(d.summary.oneLine)}</div>
+    <ol class="toc">
+      <li>진로 일관성·전공 적합성 진단</li><li>교과별 세특 강점·보완 포인트</li>
+      <li>지역 연계 심화 탐구 주제 3선</li><li>다음 학기 4주 실행 로드맵</li>
+    </ol>
+    ${foot(1)}
+  </section>
+
+  <section class="page">
+    ${head}
+    <h2><span class="no">1</span>진로 일관성 및 전공 적합성 진단</h2>
+    <p class="lead">'${esc(s.career)}' 진로와 관련된 키워드가 교과별 세특에 얼마나 담겨 있는지 분석했습니다.</p>
+    ${d.keywords.map(k => `
+      <div class="kw"><b>${esc(k.subject)}</b>
+        <div>${k.hit.map(x => `<span class="chip hit">${esc(x)}</span>`).join('')}${k.miss.map(x => `<span class="chip miss">+ ${esc(x)}</span>`).join('')}</div>
+        <div class="pct">매칭 ${k.match}%<div class="meter-track"><div class="meter-fill" style="width:${Number(k.match)}%;background:${k.match >= 70 ? 'var(--navy)' : 'var(--gold)'}"></div></div></div>
+      </div>`).join('')}
+    <p class="legend"><span class="chip hit">키워드</span> 생기부에 이미 있는 진로 키워드 &nbsp; <span class="chip miss">+ 키워드</span> 앞으로 채우면 좋은 키워드</p>
+
+    <h2><span class="no">2</span>주요 교과별 세특 강점 및 보완 포인트</h2>
+    <table>
+      <thead><tr><th>교과</th><th>강점</th><th>보완 포인트</th><th>추천 활동</th></tr></thead>
+      <tbody>${d.subjects.map(x => `<tr><td>${esc(x.subject)}</td><td>${esc(x.strength)}</td><td>${esc(x.gap)}</td><td class="act">${esc(x.action)}</td></tr>`).join('')}</tbody>
+    </table>
+    ${foot(2)}
+  </section>
+
+  <section class="page">
+    ${head}
+    <h2><span class="no">3</span>구리·남양주 지역 인프라 연계 심화 탐구 주제 3선</h2>
+    <p class="lead">우리 동네 데이터로 하는 탐구는 다른 지원자와 겹치지 않고, 직접 해 본 과정이 세특에 구체적으로 남습니다.</p>
+    ${d.topics.map((t, i) => `
+      <div class="topic">
+        <div class="topic-head"><h3>주제 ${i + 1}. ${esc(t.title)}</h3><span class="region">${esc(t.region)}</span></div>
+        <p class="q">탐구 질문: ${esc(t.question)}</p>
+        <div class="topic-grid">
+          <div><dt style="font-size:11px;color:var(--muted)">탐구 방법</dt><ol>${list(t.method)}</ol></div>
+          <dl><dt>연계 과목</dt><dd>${esc(t.subjects.join(' · '))}</dd><dt>추천 도서</dt><dd>${esc(t.books.join(', '))}</dd></dl>
+        </div>
+      </div>`).join('')}
+    ${foot(3)}
+  </section>
+
+  <section class="page">
+    ${head}
+    <h2><span class="no">4</span>다음 학기 수행평가·세특 4주 실행 로드맵</h2>
+    <p class="lead">탐구 1건을 4주 안에 끝내고, 수행평가 발표와 세특 기록으로 이어지게 짠 일정입니다.</p>
+    <div class="road">${d.roadmap.map(w => `
+      <div class="week"><small>${esc(w.week)}</small><h3>${esc(w.goal)}</h3><ul>${list(w.tasks)}</ul><div class="out">결과물: ${esc(w.output)}</div></div>`).join('')}
+    </div>
+    <div class="closing"><b>컨설턴트 코멘트</b><br>정보·수학의 강점은 이미 충분합니다. 이번 학기에는 <b>지역 데이터 탐구 1건</b>을 국어·영어 활동과 연결해 "기술을 사람과 사회 문제에 쓰는 학생"이라는 이야기를 완성하는 것이 목표입니다.</div>
+    <p class="disclaimer">본 리포트는 시연용 샘플로, 학생 정보·생기부 내용·점수는 모두 가상으로 만든 것입니다. 실제 리포트는 학생 생활기록부 원본 분석과 1:1 상담을 거쳐 작성됩니다.</p>
+    ${foot(4)}
+  </section>`;
+}
+
+const fallback = () => JSON.parse(document.getElementById('fallback').textContent);
+fetch('data/sample_student.json')
+  .then(r => { if (!r.ok) throw 0; return r.json(); })
+  .catch(fallback) // file:// 로 열면 fetch 가 막혀서 예비 데이터 사용
+  .then(render);
+</script>
+</body>
+</html>
